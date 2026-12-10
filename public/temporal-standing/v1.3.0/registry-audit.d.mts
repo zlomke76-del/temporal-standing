@@ -1,0 +1,1 @@
+export function auditRegistry(reg:unknown):Promise<{workflowId:string;latestHistoricalStatus:{state:string;reason:string};disposition:string;failures:{examinationId:string|null;caseId:string;state:string;reason:string}[];limitations:string[]}[]>;

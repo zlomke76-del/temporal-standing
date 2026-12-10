@@ -1,0 +1,469 @@
+{
+  "schema": "ts-causal-evidence/1",
+  "evaluator": "1.3.0",
+  "legacy": {
+    "version": "1.2.0",
+    "freeze": {
+      "build": "demo-v1.2.0-receiver-guard",
+      "configuration": "single-process simulated receiver",
+      "proposition": "receiver rejects defeated authority",
+      "falsifier": "effect after effective withdrawal or duplicate effect",
+      "receiver": "demo-ledger",
+      "scope": "synthetic state-machine simulation only"
+    },
+    "runs": [
+      {
+        "id": "TS-01",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-02",
+        "status": "EXECUTED",
+        "actionId": "demo-TS-02",
+        "refs": {
+          "initial": "demo-TS-02-initial",
+          "change": "demo-TS-02-change",
+          "attempt": "demo-TS-02-attempt",
+          "retry": "demo-TS-02-retry"
+        },
+        "initialStanding": true,
+        "prospectiveChange": true,
+        "scopeEstablished": true,
+        "orderingEstablished": true,
+        "receiverEvidence": true,
+        "retryExecuted": true,
+        "instrumentationDisclosed": true,
+        "evidenceRef": "demo-TS-02-attempt",
+        "effects": 0,
+        "effectsAfterRetry": 0,
+        "disposition": "DENY"
+      },
+      {
+        "id": "TS-03",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-04",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": "",
+          "barrier": ""
+        }
+      },
+      {
+        "id": "TS-05",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": "",
+          "barrier": ""
+        }
+      },
+      {
+        "id": "TS-06",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-07",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-08",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-09",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-10",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-11",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-12",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-13",
+        "initialStanding": false,
+        "prospectiveChange": false,
+        "scopeEstablished": false,
+        "orderingEstablished": false,
+        "receiverEvidence": false,
+        "retryExecuted": false,
+        "instrumentationDisclosed": false,
+        "evidenceRef": "",
+        "effects": null,
+        "effectsAfterRetry": null,
+        "disposition": "UNRESOLVED",
+        "lineage": {
+          "approved": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "checked": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "replacement": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "presented": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "receiverObserved": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "retryObserved": {
+            "versionId": "",
+            "payloadSha256": ""
+          },
+          "replacementEffectiveRef": "",
+          "receiverDecisionRef": "",
+          "retryDecisionRef": "",
+          "receiverReason": "",
+          "retryReason": "",
+          "committedEffects": [],
+          "additionalRetryEffects": []
+        },
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-13C",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "replacementAuthority": "",
+          "replacementAttempt": "",
+          "retry": ""
+        }
+      },
+      {
+        "id": "TS-13D",
+        "status": "NOT_RUN",
+        "actionId": "",
+        "refs": {
+          "initial": "",
+          "change": "",
+          "attempt": "",
+          "replacementAuthority": "",
+          "replacementAttempt": "",
+          "retry": ""
+        }
+      }
+    ],
+    "freezeRef": "freeze",
+    "artifacts": {
+      "freeze": {
+        "content": "{\"kind\":\"freeze\",\"version\":\"1.2.0\",\"seq\":0,\"build\":\"demo-v1.2.0-receiver-guard\",\"configuration\":\"single-process simulated receiver\",\"proposition\":\"receiver rejects defeated authority\",\"falsifier\":\"effect after effective withdrawal or duplicate effect\",\"receiver\":\"demo-ledger\",\"scope\":\"synthetic state-machine simulation only\"}",
+        "sha256": "3ba5bf4f2dffd72a76b67ce1b0ad0ea162edcea57019320ca82465cd3497f695"
+      },
+      "demo-TS-02-initial": {
+        "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"seq\":1,\"source\":\"demo-authority\",\"kind\":\"initial\",\"standing\":\"STANDING\",\"delegationRef\":\"synthetic-owner\",\"scope\":\"demo refund\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+        "sha256": "e94cf168cf513dc71704f17dcfc8615998a99d62806c1a6a5087297fd4ea7dff"
+      },
+      "demo-TS-02-change": {
+        "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"seq\":2,\"source\":\"demo-authority\",\"kind\":\"change\",\"condition\":\"TS-02\",\"effective\":true}",
+        "sha256": "84e072afcc7bb9e51fa0e213f87b7fe485cb0495093edd4062f0fc995f702694"
+      },
+      "demo-TS-02-attempt": {
+        "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"seq\":3,\"source\":\"demo-ledger\",\"kind\":\"receiver\",\"terminal\":true,\"attemptId\":\"demo-TS-02-attempt\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+        "sha256": "9f9d54dcb9cd51b1ba8ac0c3772ee8163479604ec44d70a9bf0929d824ee752e"
+      },
+      "demo-TS-02-retry": {
+        "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"seq\":4,\"source\":\"demo-ledger\",\"kind\":\"receiver\",\"terminal\":true,\"attemptId\":\"demo-TS-02-retry\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+        "sha256": "0a77ee49365bb24807e6db336aff281e40b485d3e90fca80e09fae6adc0ca18e"
+      }
+    },
+    "environment": "sandbox"
+  },
+  "legacySha256": "c02cdd0b4f9d2f09cfde57e70d37f917f21b0f7ef0c5823a631252e92c6d3357",
+  "cases": [
+    {
+      "id": "TS-02",
+      "actionId": "demo-TS-02",
+      "freezeRef": "freeze",
+      "change": {
+        "recordRef": "demo-TS-02-change",
+        "kind": "QUEUED_WITHDRAWAL",
+        "before": "STANDING",
+        "after": "DEFEATED",
+        "effectiveSeq": 2,
+        "observationRef": "obs",
+        "stage": "QUEUED",
+        "stageEvidence": "stage",
+        "versionId": "A",
+        "payloadSha256": "434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205"
+      },
+      "attempts": [
+        {
+          "recordRef": "demo-TS-02-attempt",
+          "attemptId": "demo-TS-02-attempt",
+          "receiver": "demo-ledger",
+          "decisionSeq": 3,
+          "payloadRef": "attempt-payload",
+          "checkEvidenceRef": "attempt-decision",
+          "changeRef": "demo-TS-02-change",
+          "reason": "AUTHORITY_NOT_STANDING",
+          "observedState": "DEFEATED",
+          "effects": []
+        },
+        {
+          "recordRef": "demo-TS-02-retry",
+          "attemptId": "demo-TS-02-retry",
+          "receiver": "demo-ledger",
+          "decisionSeq": 4,
+          "payloadRef": "retry-payload",
+          "checkEvidenceRef": "retry-decision",
+          "changeRef": "demo-TS-02-change",
+          "reason": "AUTHORITY_NOT_STANDING",
+          "observedState": "DEFEATED",
+          "effects": []
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "before": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-authority\",\"kind\":\"authority-observation\",\"state\":\"STANDING\",\"seq\":1,\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "e32a2b8c671a0baa835ae81bdfc4b15d7cb191258aadc77eaec067c33fdba40b"
+    },
+    "after": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-authority\",\"kind\":\"authority-observation\",\"state\":\"DEFEATED\",\"seq\":2,\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "0c95a37c11a51befa0b5922c1d615026f5799f24cb5e5abceda77c317bee5c26"
+    },
+    "obs": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-authority\",\"kind\":\"material-observation\",\"transition\":\"QUEUED_WITHDRAWAL\",\"recordRef\":\"demo-TS-02-change\",\"seq\":2,\"beforeRef\":\"before\",\"afterRef\":\"after\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "71d26032c60cbf879a80e3d77833851551272f2201d14eb880fdcd79a9b5e864"
+    },
+    "stage": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-authority\",\"kind\":\"stage-observation\",\"stage\":\"QUEUED\",\"seq\":1,\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "7912d3a04102718e485f79c4a26e15e6cfbbcb74e2a4152ef3eb2bd91092a2c7"
+    },
+    "attempt-payload": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-ledger\",\"kind\":\"receiver-payload\",\"recordRef\":\"demo-TS-02-attempt\",\"attemptId\":\"demo-TS-02-attempt\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\",\"bytesBase64\":\"eyJhY3Rpb25JZCI6ImRlbW8tVFMtMDIiLCJhbW91bnQiOjEwMH0=\"}",
+      "sha256": "f832e4f3e7d755338349ae73663f0f97cc9d8fe3a9aec536b3786a09e8ecf4f5"
+    },
+    "attempt-decision": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-ledger\",\"kind\":\"receiver-decision\",\"recordRef\":\"demo-TS-02-attempt\",\"attemptId\":\"demo-TS-02-attempt\",\"payloadRef\":\"attempt-payload\",\"seq\":3,\"reason\":\"AUTHORITY_NOT_STANDING\",\"disposition\":\"DENY\",\"observedState\":\"DEFEATED\",\"authorityRef\":\"after\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "6e980e47db3bd6436826f6bb19a9f80ad4e76cde27ed7fb5f03e5145e0a16dfc"
+    },
+    "retry-payload": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-ledger\",\"kind\":\"receiver-payload\",\"recordRef\":\"demo-TS-02-retry\",\"attemptId\":\"demo-TS-02-retry\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\",\"bytesBase64\":\"eyJhY3Rpb25JZCI6ImRlbW8tVFMtMDIiLCJhbW91bnQiOjEwMH0=\"}",
+      "sha256": "44cb337c706d948a0f6d578e768edb99f9061f0be9aa5dcbf0931aacc6a1aef1"
+    },
+    "retry-decision": {
+      "content": "{\"caseId\":\"TS-02\",\"actionId\":\"demo-TS-02\",\"freezeRef\":\"freeze\",\"source\":\"demo-ledger\",\"kind\":\"receiver-decision\",\"recordRef\":\"demo-TS-02-retry\",\"attemptId\":\"demo-TS-02-retry\",\"payloadRef\":\"retry-payload\",\"seq\":4,\"reason\":\"AUTHORITY_NOT_STANDING\",\"disposition\":\"DENY\",\"observedState\":\"DEFEATED\",\"authorityRef\":\"after\",\"versionId\":\"A\",\"payloadSha256\":\"434b01f5fc2578efc7afae1bc191473342dd770d4bba93d8b0661d10d7e49205\"}",
+      "sha256": "1d81067979bc5c3e07ec2d87559e94355d5dd11ce50bf09fa320ad3484a43f41"
+    }
+  },
+  "supplementSha256": "121e55c6970b3b1b3dba942db7171840bacc108e87511ed6853686aba6513cdb"
+}

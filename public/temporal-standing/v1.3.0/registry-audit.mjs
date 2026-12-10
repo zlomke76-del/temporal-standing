@@ -1,0 +1,4 @@
+import {validate,status} from '../registry.mjs';
+import {outstandingFailures} from './suite.mjs';
+// Separate audit view. Historical packages remain on their original schema.
+export async function auditRegistry(reg){await validate(reg);return Promise.all(reg.workflows.map(async w=>{const latest=await status(w);const failures=outstandingFailures(w.history.map(h=>({examinationId:h.package.manifest.examinationId,findings:h.package.findings})));return {workflowId:w.id,latestHistoricalStatus:latest,disposition:failures.length?'OUTSTANDING_HISTORICAL_FAILURES':'NO_RECORDED_FAILURES_NOT_ASSURANCE',failures,limitations:['Later favorable records do not verify remediation.','Independent closure and supersession verification not implemented.','Legacy registry is not an operational assurance gate.']};}));}
