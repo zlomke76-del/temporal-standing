@@ -43,7 +43,7 @@ PRESERVED, DEFEATED, UNRESOLVED and NOT RUN describe the submitted examination o
 
 ## Contributions and licensing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [LICENSE](LICENSE). The license text is retained from the supplied upstream repository. The owner must confirm rights and publication scope before public release. This distribution does not include or grant rights to proprietary Harmonic enforcement code, Solace application code outside the two examination helpers, or trademarks.
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [LICENSE](LICENSE). The examination toolkit is licensed under Apache-2.0. This distribution does not include or grant rights to proprietary Harmonic enforcement code, Solace application code outside the two examination helpers, or trademarks.
 
 
 ## Scientific references and citation
