@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {blank,fields,known,makePlan,parseSession,planText} from '../app/temporal-standing-test/lab/workflow-model.ts';
+import {cases} from '../public/temporal-standing/suite.mjs';
+const w=blank(); assert.equal(fields.length,8); assert.equal(makePlan(w,cases).openQuestions.length,8); assert.equal(cases.length,15);
+for(const [key] of fields) w[key]='Example '+key;
+const p=makePlan(w,cases); assert.equal(p.openQuestions.length,0);assert.equal(p.status,'PREPARATION_ONLY');assert.equal(p.challenges.length,15);assert.ok(p.challenges.every(c=>c.execution==='NOT_RUN'&&c.applicability==='REVIEW_REQUIRED'));assert.deepEqual(parseSession(JSON.stringify(p)),w);
+for(const bad of ['unknown','not sure','n/a','TBD','none','']) assert.equal(known(bad),false);
+assert.throws(()=>parseSession('{}'));assert.throws(()=>parseSession(JSON.stringify({...p,workflow:{...w,action:3}})));assert.throws(()=>parseSession(JSON.stringify({...p,workflow:{...w,action:'x'.repeat(8001)}})));
+assert.ok(planText(w,cases).includes('PREPARATION ONLY')); assert.ok(planText(w,cases).includes('TS-13D'));assert.ok(planText(w,cases).includes('TS-12'));assert.ok(planText(w,cases).includes('Never execute live'));
+console.log('Workflow planning assertions passed.');
