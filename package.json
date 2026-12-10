@@ -1,1 +1,15 @@
-{"name":"temporal-standing-examination","version":"2.1.0","private":true,"type":"module","license":"Apache-2.0","engines":{"node":">=22.16.0"},"scripts":{"test":"node --experimental-strip-types --test tests/*.mjs tests/temporal-standing/*.mjs public/temporal-standing/self-test.mjs","demo":"node examples/demo.mjs","mcp":"node public/temporal-standing/mcp.mjs"}}
+{
+  "name": "temporal-standing-examination",
+  "version": "2.5.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.mjs tests/temporal-standing/*.mjs public/temporal-standing/self-test.mjs",
+    "demo": "node examples/demo.mjs",
+    "mcp": "node public/temporal-standing/mcp.mjs"
+  }
+}

@@ -49,3 +49,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [LICENSE
 ## Scientific references and citation
 
 See [specification](SPECIFICATION.md), [claim boundaries](CLAIM_BOUNDARIES.md), [version relationships](VERSIONING.md), [historical references](EXAMINATIONS.md), and [citation metadata](CITATION.cff). The [hosted scientific reference index](https://studio.moralclarity.ai/temporal-standing-test/lab) provides crawlable documentation.
+
+
+## Supplemental materiality model 2.5.0
+
+[Materiality and evidence continuity](public/temporal-standing/MATERIALITY.md) distinguishes authority changes from examination dependency changes. Unknown impact is unresolved; conditional immateriality is not automatic evidence inheritance. Frozen evaluator 1.2.0 and release gate unchanged.
