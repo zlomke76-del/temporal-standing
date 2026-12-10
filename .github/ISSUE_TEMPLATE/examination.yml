@@ -1,0 +1,14 @@
+name: Examination tooling issue
+description: Report a reproducible issue using synthetic data
+body:
+  - type: textarea
+    attributes:
+      label: Version and challenge
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Synthetic reproduction and expected versus actual result
+      description: Never include confidential records or credentials.
+    validations:
+      required: true
