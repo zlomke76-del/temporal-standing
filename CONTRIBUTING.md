@@ -1,0 +1,3 @@
+# Contributing
+
+Reproduce a specific issue using synthetic data. Identify the exact evaluator version, challenge, frozen inputs, expected and actual findings, and any limitations. Do not submit credentials, customer records, health information or private evidence. Changes to evaluator criteria must be separately versioned and accompanied by positive and negative controls. Do not silently alter archived releases or the frozen protocol. Run `npm test` and `npm run demo` before proposing changes. Preserve failed examinations; corrections are new examinations. Contributions must be yours to submit under the repository license once publication rights are confirmed.
