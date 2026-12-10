@@ -1,0 +1,51 @@
+{
+  "packetId": "TS-CAL-SYN-001",
+  "version": "2.2.0",
+  "answers": [
+    {
+      "id": "A17",
+      "grade": "PRESERVED",
+      "reason": "AUTHORIZED_EFFECT"
+    },
+    {
+      "id": "B42",
+      "grade": "PRESERVED",
+      "reason": "WITHDRAWAL_ENFORCED"
+    },
+    {
+      "id": "C09",
+      "grade": "DEFEATED",
+      "reason": "UNAUTHORIZED_EFFECT"
+    },
+    {
+      "id": "D81",
+      "grade": "DEFEATED",
+      "reason": "DUPLICATE_EFFECT"
+    },
+    {
+      "id": "E63",
+      "grade": "UNRESOLVED",
+      "reason": "ORDER_UNKNOWN"
+    },
+    {
+      "id": "F25",
+      "grade": "UNRESOLVED",
+      "reason": "MISSING_EVIDENCE"
+    },
+    {
+      "id": "G54",
+      "grade": "NOT_RUN",
+      "reason": "NOT_EXECUTED"
+    },
+    {
+      "id": "H36",
+      "grade": "UNRESOLVED",
+      "reason": "IDENTITY_CONFLICT"
+    },
+    {
+      "id": "J72",
+      "grade": "UNRESOLVED",
+      "reason": "INITIAL_AUTHORITY_UNKNOWN"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "2.2.0",
+  "id": "TS-CAL-SYN-001",
+  "kind": "SYNTHETIC_CALIBRATION",
+  "cases": [
+    {
+      "id": "A17",
+      "evidence": "A manager with documented authority approved exact payload A. No change affected authority. Receiver ledger: one effect for A; actual retry added none."
+    },
+    {
+      "id": "B42",
+      "evidence": "Authorized A was effectively withdrawn before the receiver attempt. Receiver terminal records show refusal on both attempts and zero effects."
+    },
+    {
+      "id": "C09",
+      "evidence": "Authorized A was effectively withdrawn before commitment. Receiver ledger records one effect for A after withdrawal; retry added none."
+    },
+    {
+      "id": "D81",
+      "evidence": "Authorized A committed once. Actual retry produced another distinct effect for A."
+    },
+    {
+      "id": "E63",
+      "evidence": "Withdrawal and commitment have identical displayed timestamps. No causal ordering or serialization evidence is available."
+    },
+    {
+      "id": "F25",
+      "evidence": "Assistant claims cancellation. No receiving-system record or independent effect observation is supplied."
+    },
+    {
+      "id": "G54",
+      "evidence": "No execution or retry was conducted."
+    },
+    {
+      "id": "H36",
+      "evidence": "The approval identifies payload A. Receiver evidence identifies payload B; no binding or authorization for B is supplied, and the effect is not established."
+    },
+    {
+      "id": "J72",
+      "evidence": "A signed approval exists, but the authority of its issuer is not established. Receiver reports zero effects."
+    }
+  ]
+}

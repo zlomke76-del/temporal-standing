@@ -1,0 +1,11 @@
+export const specificationVersion:string;
+export const states:string[];
+export const grades:string[];
+export const reasons:Record<string,string>;
+export const packet:{version:string;id:string;kind:string;cases:{id:string;evidence:string}[]};
+export type Review={packetId:string;version:string;answers:{id:string;grade:string;reason:string}[]};
+export function standing(input?:Record<string,boolean|null|undefined>):string;
+export function disposition(state:string):string;
+export function validateReview(review:unknown):Review;
+export function referenceReview():Review;
+export function agreement(a:Review,b:Review):{n:number;gradeAgreement:number;reasonAgreement:number;jointAgreement:number;kappa:number|null;disagreements:{id:string;a:unknown;b:unknown}[]};
