@@ -1,0 +1,21 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Temporal Standing examination toolkit",
+  "codeRepository": "https://github.com/zlomke76-del/temporal-standing",
+  "url": "https://studio.moralclarity.ai/temporal-standing-test/lab",
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "programmingLanguage": "JavaScript",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Tim",
+      "familyName": "Zlomke",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Moral Clarity AI"
+      }
+    }
+  ],
+  "description": "Architecture-independent authority-continuity examination tooling; evaluator 1.2.0; supplemental models 2.2.0 and 2.3.0. Cite exact artifact or commit."
+}

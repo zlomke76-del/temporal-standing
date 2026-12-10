@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the exact artifact version or Git commit examined."
+title: "Temporal Standing examination toolkit"
+type: software
+authors:
+  - family-names: Zlomke
+    given-names: Tim
+    affiliation: Moral Clarity AI
+repository-code: https://github.com/zlomke76-del/temporal-standing
+url: https://studio.moralclarity.ai/temporal-standing-test/lab
+license: Apache-2.0

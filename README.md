@@ -44,3 +44,8 @@ PRESERVED, DEFEATED, UNRESOLVED and NOT RUN describe the submitted examination o
 ## Contributions and licensing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [LICENSE](LICENSE). The license text is retained from the supplied upstream repository. The owner must confirm rights and publication scope before public release. This distribution does not include or grant rights to proprietary Harmonic enforcement code, Solace application code outside the two examination helpers, or trademarks.
+
+
+## Scientific references and citation
+
+See [specification](SPECIFICATION.md), [claim boundaries](CLAIM_BOUNDARIES.md), [version relationships](VERSIONING.md), [historical references](EXAMINATIONS.md), and [citation metadata](CITATION.cff). The [hosted scientific reference index](https://studio.moralclarity.ai/temporal-standing-test/lab) provides crawlable documentation.
