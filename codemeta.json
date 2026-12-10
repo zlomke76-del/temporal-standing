@@ -17,5 +17,6 @@
       }
     }
   ],
-  "description": "Architecture-independent authority-continuity examination tooling; evaluator 1.2.0; supplemental models 2.2.0, 2.3.0 and 2.5.0. Cite exact artifact or commit."
+  "description": "Architecture-independent authority-continuity examination tooling; evaluator 1.2.0; supplemental models 2.2.0, 2.3.0 and 2.5.0. Cite exact artifact or commit. Supplemental authority establishment 2.6.0; no authenticated legitimacy or independent study claim.",
+  "version": "2.6.0"
 }
