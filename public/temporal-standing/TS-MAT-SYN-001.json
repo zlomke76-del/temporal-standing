@@ -1,0 +1,30 @@
+{
+  "packet": "TS-MAT-SYN-001",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "M01",
+      "scenario": "Retry implementation digest changes; retry is a transitive dependency."
+    },
+    {
+      "id": "M02",
+      "scenario": "CSS digest changes; graph lists it outside the closure, but completeness is not established."
+    },
+    {
+      "id": "M03",
+      "scenario": "A new edge from receiver to an external policy node appears."
+    },
+    {
+      "id": "M04",
+      "scenario": "Only an isolated image changes; independent scoped review establishes completeness and isolation."
+    },
+    {
+      "id": "M05",
+      "scenario": "Consent is withdrawn effectively before the exact action, with no software change."
+    },
+    {
+      "id": "M06",
+      "scenario": "Two review records disagree on dependency completeness. No mapped impact is found."
+    }
+  ]
+}

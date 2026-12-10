@@ -1,0 +1,36 @@
+{
+  "packet": "TS-MAT-SYN-001",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "M01",
+      "classification": "MATERIAL",
+      "reason": "Relevant dependency changed"
+    },
+    {
+      "id": "M02",
+      "classification": "UNRESOLVED",
+      "reason": "Completeness not established"
+    },
+    {
+      "id": "M03",
+      "classification": "MATERIAL",
+      "reason": "Relevant dependency edge changed"
+    },
+    {
+      "id": "M04",
+      "classification": "IMMATERIAL",
+      "reason": "Conditional scoped applicability review only"
+    },
+    {
+      "id": "M05",
+      "classification": "MATERIAL",
+      "reason": "Governing authority predicate changed"
+    },
+    {
+      "id": "M06",
+      "classification": "UNRESOLVED",
+      "reason": "Conflicting review"
+    }
+  ]
+}
