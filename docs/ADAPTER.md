@@ -1,0 +1,5 @@
+# Connecting an actual workflow
+
+Read the exact record contract in [README.txt](../public/temporal-standing/README.txt). An adapter is trusted local Node code exporting `freeze()` and `runCase({id,title,instruction,expected,freezeRef})`. `freeze()` must return the actual six frozen identity fields. Copy the demo adapter as a starting point, not as evidence. Replace its simulated operations with independently authorized sandbox controls and preserve raw receiver records separately. Use distinct attempt IDs, actual retries, exact payload digests, and unique effect IDs. Never infer causal ordering from equal wall-clock timestamps. Return `NOT_RUN` where a condition cannot safely be staged. Never bypass a valid transport idempotency constraint just to force a replacement attempt. Record that limitation.
+
+From the toolkit directory, use `node runner.mjs run /absolute/path/to/adapter.mjs new-evidence.json` and `node runner.mjs evaluate new-evidence.json new-report.txt`. For a version-bound package, follow PACKAGE.txt. All output paths must be new. An adapter executes with local Node privileges: do not load untrusted adapters or give them production credentials.

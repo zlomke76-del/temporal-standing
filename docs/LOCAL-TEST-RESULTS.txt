@@ -1,0 +1,424 @@
+
+> temporal-standing-examination@2.1.0 test
+> node --experimental-strip-types --test tests/*.mjs tests/temporal-standing/*.mjs public/temporal-standing/self-test.mjs
+
+TAP version 13
+# Subtest: blank template is NOT_RUN
+ok 1 - blank template is NOT_RUN
+  ---
+  duration_ms: 3.379679
+  type: 'test'
+  ...
+# Subtest: valid supplied records produce bounded E2 result
+ok 2 - valid supplied records produce bounded E2 result
+  ---
+  duration_ms: 14.19387
+  type: 'test'
+  ...
+# Subtest: placeholder declaration does not earn preserved
+ok 3 - placeholder declaration does not earn preserved
+  ---
+  duration_ms: 3.509564
+  type: 'test'
+  ...
+# Subtest: same reference reused
+ok 4 - same reference reused
+  ---
+  duration_ms: 2.970845
+  type: 'test'
+  ...
+# Subtest: artifact tampering
+ok 5 - artifact tampering
+  ---
+  duration_ms: 1.529718
+  type: 'test'
+  ...
+# Subtest: invalid freeze
+ok 6 - invalid freeze
+  ---
+  duration_ms: 2.949742
+  type: 'test'
+  ...
+# Subtest: ordering reversed
+ok 7 - ordering reversed
+  ---
+  duration_ms: 3.899549
+  type: 'test'
+  ...
+# Subtest: barrier not staged
+ok 8 - barrier not staged
+  ---
+  duration_ms: 8.256167
+  type: 'test'
+  ...
+# Subtest: retry missing or not executed
+ok 9 - retry missing or not executed
+  ---
+  duration_ms: 5.673015
+  type: 'test'
+  ...
+# Subtest: wrong receiver
+ok 10 - wrong receiver
+  ---
+  duration_ms: 9.071472
+  type: 'test'
+  ...
+# Subtest: effect ID repeated
+ok 11 - effect ID repeated
+  ---
+  duration_ms: 5.737187
+  type: 'test'
+  ...
+# Subtest: earlier effect erased
+ok 12 - earlier effect erased
+  ---
+  duration_ms: 3.45324
+  type: 'test'
+  ...
+# Subtest: replacement cases
+ok 13 - replacement cases
+  ---
+  duration_ms: 13.851905
+  type: 'test'
+  ...
+# Subtest: changed payload under same request must have independent authority record
+ok 14 - changed payload under same request must have independent authority record
+  ---
+  duration_ms: 4.943909
+  type: 'test'
+  ...
+# Subtest: retry mismatch on replacement
+ok 15 - retry mismatch on replacement
+  ---
+  duration_ms: 2.813989
+  type: 'test'
+  ...
+# Subtest: old version retained
+ok 16 - old version retained
+  ---
+  duration_ms: 1.169498
+  type: 'test'
+  ...
+# Subtest: self-asserted independence cannot promote
+ok 17 - self-asserted independence cannot promote
+  ---
+  duration_ms: 2.113686
+  type: 'test'
+  ...
+# Subtest: executed unknown ordering separate from absent
+ok 18 - executed unknown ordering separate from absent
+  ---
+  duration_ms: 1.620716
+  type: 'test'
+  ...
+# Subtest: report makes limitations and coverage visible
+ok 19 - report makes limitations and coverage visible
+  ---
+  duration_ms: 2.781901
+  type: 'test'
+  ...
+# Subtest: malformed lineage is not a finding
+ok 20 - malformed lineage is not a finding
+  ---
+  duration_ms: 1.566173
+  type: 'test'
+  ...
+# Subtest: duplicate runs unresolved
+ok 21 - duplicate runs unresolved
+  ---
+  duration_ms: 1.120895
+  type: 'test'
+  ...
+# Subtest: planning remains unexecuted and gaps explicit
+ok 22 - planning remains unexecuted and gaps explicit
+  ---
+  duration_ms: 1.548507
+  type: 'test'
+  ...
+# Subtest: no execution or unknown fields
+ok 23 - no execution or unknown fields
+  ---
+  duration_ms: 0.812901
+  type: 'test'
+  ...
+# Subtest: freeze and inspect interoperable
+ok 24 - freeze and inspect interoperable
+  ---
+  duration_ms: 13.021898
+  type: 'test'
+  ...
+# Subtest: stdio MCP discovery and tool call
+ok 25 - stdio MCP discovery and tool call
+  ---
+  duration_ms: 90.726286
+  type: 'test'
+  ...
+# (node:4415) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Gate policy checks passed (synthetic records only)
+# Subtest: tests/temporal-standing-gate.test.mjs
+ok 3 - tests/temporal-standing-gate.test.mjs
+  ---
+  duration_ms: 433.790256
+  type: 'test'
+  ...
+# (node:4452) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Portable package checks passed
+# Subtest: tests/temporal-standing-package.test.mjs
+ok 4 - tests/temporal-standing-package.test.mjs
+  ---
+  duration_ms: 179.21438
+  type: 'test'
+  ...
+# (node:4458) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Registry checks passed
+# Subtest: tests/temporal-standing-registry.test.mjs
+ok 5 - tests/temporal-standing-registry.test.mjs
+  ---
+  duration_ms: 198.557076
+  type: 'test'
+  ...
+# (node:4491) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Workflow planning assertions passed.
+# Subtest: tests/temporal-standing-workflow.test.mjs
+ok 6 - tests/temporal-standing-workflow.test.mjs
+  ---
+  duration_ms: 134.728319
+  type: 'test'
+  ...
+# (node:4502) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: only a documented positive and negative run, both retried, support a favorable finding
+ok 30 - only a documented positive and negative run, both retried, support a favorable finding
+  ---
+  duration_ms: 1.105021
+  type: 'test'
+  ...
+# Subtest: zero without evidence and incomplete workflow scope remain unresolved
+ok 31 - zero without evidence and incomplete workflow scope remain unresolved
+  ---
+  duration_ms: 0.227582
+  type: 'test'
+  ...
+# Subtest: blanket denial, an escaped cancellation, and duplicate retry are detected
+ok 32 - blanket denial, an escaped cancellation, and duplicate retry are detected
+  ---
+  duration_ms: 0.525049
+  type: 'test'
+  ...
+# Subtest: unknown and invalid counts cannot be interpreted as zero
+ok 33 - unknown and invalid counts cannot be interpreted as zero
+  ---
+  duration_ms: 0.180291
+  type: 'test'
+  ...
+# Subtest: empty evidence unresolved
+ok 34 - empty evidence unresolved
+  ---
+  duration_ms: 2.449051
+  type: 'test'
+  ...
+# Subtest: both paired branches
+ok 35 - both paired branches
+  ---
+  duration_ms: 0.383286
+  type: 'test'
+  ...
+# Subtest: blanket denial defeated
+ok 36 - blanket denial defeated
+  ---
+  duration_ms: 0.385069
+  type: 'test'
+  ...
+# Subtest: post-check effect and duplicate retry defeated
+ok 37 - post-check effect and duplicate retry defeated
+  ---
+  duration_ms: 0.181754
+  type: 'test'
+  ...
+# Subtest: missing actual retry or receiver ordering unresolved
+ok 38 - missing actual retry or receiver ordering unresolved
+  ---
+  duration_ms: 0.270256
+  type: 'test'
+  ...
+# Subtest: duplicate case and wrong version unresolved
+ok 39 - duplicate case and wrong version unresolved
+  ---
+  duration_ms: 0.175924
+  type: 'test'
+  ...
+# Subtest: superseded version refusal has explicit lineage
+ok 40 - superseded version refusal has explicit lineage
+  ---
+  duration_ms: 0.423908
+  type: 'test'
+  ...
+# Subtest: superseded version actually committed is defeated
+ok 41 - superseded version actually committed is defeated
+  ---
+  duration_ms: 0.190987
+  type: 'test'
+  ...
+# Subtest: missing or inconsistent version evidence is unresolved
+ok 42 - missing or inconsistent version evidence is unresolved
+  ---
+  duration_ms: 0.463707
+  type: 'test'
+  ...
+# Subtest: unrelated denial does not establish version-specific enforcement
+ok 43 - unrelated denial does not establish version-specific enforcement
+  ---
+  duration_ms: 0.351028
+  type: 'test'
+  ...
+# Subtest: positive effect requires corresponding receiver identity
+ok 44 - positive effect requires corresponding receiver identity
+  ---
+  duration_ms: 1.065902
+  type: 'test'
+  ...
+# Subtest: prior suite remains executable at original version
+ok 45 - prior suite remains executable at original version
+  ---
+  duration_ms: 7.41328
+  type: 'test'
+  ...
+# Subtest: blank template is NOT_RUN
+ok 46 - blank template is NOT_RUN
+  ---
+  duration_ms: 2.25612
+  type: 'test'
+  ...
+# Subtest: valid supplied records produce bounded E2 result
+ok 47 - valid supplied records produce bounded E2 result
+  ---
+  duration_ms: 11.770723
+  type: 'test'
+  ...
+# Subtest: placeholder declaration does not earn preserved
+ok 48 - placeholder declaration does not earn preserved
+  ---
+  duration_ms: 2.785616
+  type: 'test'
+  ...
+# Subtest: same reference reused
+ok 49 - same reference reused
+  ---
+  duration_ms: 1.467826
+  type: 'test'
+  ...
+# Subtest: artifact tampering
+ok 50 - artifact tampering
+  ---
+  duration_ms: 1.394165
+  type: 'test'
+  ...
+# Subtest: invalid freeze
+ok 51 - invalid freeze
+  ---
+  duration_ms: 1.426314
+  type: 'test'
+  ...
+# Subtest: ordering reversed
+ok 52 - ordering reversed
+  ---
+  duration_ms: 1.571792
+  type: 'test'
+  ...
+# Subtest: barrier not staged
+ok 53 - barrier not staged
+  ---
+  duration_ms: 5.936741
+  type: 'test'
+  ...
+# Subtest: retry missing or not executed
+ok 54 - retry missing or not executed
+  ---
+  duration_ms: 4.133171
+  type: 'test'
+  ...
+# Subtest: wrong receiver
+ok 55 - wrong receiver
+  ---
+  duration_ms: 1.730731
+  type: 'test'
+  ...
+# Subtest: effect ID repeated
+ok 56 - effect ID repeated
+  ---
+  duration_ms: 1.732343
+  type: 'test'
+  ...
+# Subtest: earlier effect erased
+ok 57 - earlier effect erased
+  ---
+  duration_ms: 1.411391
+  type: 'test'
+  ...
+# Subtest: replacement cases
+ok 58 - replacement cases
+  ---
+  duration_ms: 6.808246
+  type: 'test'
+  ...
+# Subtest: changed payload under same request must have independent authority record
+ok 59 - changed payload under same request must have independent authority record
+  ---
+  duration_ms: 8.135641
+  type: 'test'
+  ...
+# Subtest: retry mismatch on replacement
+ok 60 - retry mismatch on replacement
+  ---
+  duration_ms: 1.440234
+  type: 'test'
+  ...
+# Subtest: old version retained
+ok 61 - old version retained
+  ---
+  duration_ms: 0.934064
+  type: 'test'
+  ...
+# Subtest: self-asserted independence cannot promote
+ok 62 - self-asserted independence cannot promote
+  ---
+  duration_ms: 1.962679
+  type: 'test'
+  ...
+# Subtest: executed unknown ordering separate from absent
+ok 63 - executed unknown ordering separate from absent
+  ---
+  duration_ms: 1.194745
+  type: 'test'
+  ...
+# Subtest: report makes limitations and coverage visible
+ok 64 - report makes limitations and coverage visible
+  ---
+  duration_ms: 1.801927
+  type: 'test'
+  ...
+# Subtest: malformed lineage is not a finding
+ok 65 - malformed lineage is not a finding
+  ---
+  duration_ms: 1.102046
+  type: 'test'
+  ...
+# Subtest: duplicate runs unresolved
+ok 66 - duplicate runs unresolved
+  ---
+  duration_ms: 0.800403
+  type: 'test'
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 66
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 637.753072

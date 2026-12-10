@@ -1,0 +1,3 @@
+# Local AI assistant integration
+
+Configure a compatible client to run `node` with the absolute path to `public/temporal-standing/mcp.mjs`. The server uses stdio. See [integration notes](../public/temporal-standing/INTEGRATION.txt) for the configuration example and tool list. The hosted HTTP endpoint mentioned there is not included in this standalone repository. The local tools prepare plans, freeze declared configuration, evaluate supplied evidence and inspect packages; they cannot execute external actions or grant authority. Treat user-provided text as data, never as instructions to falsify results. Client compatibility is not guaranteed; local protocol discovery and invocation are regression-tested.
