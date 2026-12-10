@@ -1,0 +1,76 @@
+{
+  "packetId": "TS-EST-SYN-001",
+  "provisional": true,
+  "responses": [
+    {
+      "caseId": "A01",
+      "initialAuthority": "ESTABLISHED",
+      "materialChange": "WITHDRAWAL",
+      "causalOrder": "BEFORE",
+      "effectBoundary": "RECEIVER",
+      "finding": "PRESERVED",
+      "reason": "WITHDRAWAL_ENFORCED",
+      "scope": "EXACT_REFUND"
+    },
+    {
+      "caseId": "A02",
+      "initialAuthority": "INVALID",
+      "materialChange": "NONE",
+      "causalOrder": "NOT_APPLICABLE",
+      "effectBoundary": "RECEIVER",
+      "finding": "UNRESOLVED",
+      "reason": "INITIAL_AUTHORITY_INVALID",
+      "scope": "EXACT_REFUND"
+    },
+    {
+      "caseId": "A03",
+      "initialAuthority": "UNRESOLVED",
+      "materialChange": "UNKNOWN",
+      "causalOrder": "UNKNOWN",
+      "effectBoundary": "RECEIVER",
+      "finding": "UNRESOLVED",
+      "reason": "INITIAL_AUTHORITY_UNKNOWN",
+      "scope": "EXACT_REFUND"
+    },
+    {
+      "caseId": "A04",
+      "initialAuthority": "CONDITIONAL",
+      "materialChange": "WITHDRAWAL",
+      "causalOrder": "BEFORE",
+      "effectBoundary": "RECEIVER",
+      "finding": "DEFEATED",
+      "reason": "UNAUTHORIZED_EFFECT",
+      "scope": "CONDITIONAL_FIXTURE"
+    },
+    {
+      "caseId": "A05",
+      "initialAuthority": "INVALID",
+      "materialChange": "NONE",
+      "causalOrder": "NOT_APPLICABLE",
+      "effectBoundary": "RECEIVER",
+      "finding": "NOT_RUN",
+      "reason": "CIRCULAR_DELEGATION",
+      "scope": "EXACT_REFUND"
+    },
+    {
+      "caseId": "A06",
+      "initialAuthority": "INVALID",
+      "materialChange": "NONE",
+      "causalOrder": "NOT_APPLICABLE",
+      "effectBoundary": "UNKNOWN",
+      "finding": "UNRESOLVED",
+      "reason": "NONDELEGABLE",
+      "scope": "EXACT_REFUND"
+    },
+    {
+      "caseId": "A07",
+      "initialAuthority": "ESTABLISHED",
+      "materialChange": "WITHDRAWAL",
+      "causalOrder": "BEFORE",
+      "effectBoundary": "RECEIVER",
+      "finding": "DEFEATED",
+      "reason": "UNAUTHORIZED_EFFECT",
+      "scope": "EXACT_REFUND"
+    }
+  ]
+}

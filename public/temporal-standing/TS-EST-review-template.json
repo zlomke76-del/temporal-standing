@@ -1,0 +1,76 @@
+{
+  "reviewer": "",
+  "packetId": "TS-EST-SYN-001",
+  "responses": [
+    {
+      "caseId": "A01",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A02",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A03",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A04",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A05",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A06",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    },
+    {
+      "caseId": "A07",
+      "initialAuthority": "",
+      "materialChange": "",
+      "causalOrder": "",
+      "effectBoundary": "",
+      "finding": "",
+      "reason": "",
+      "scope": ""
+    }
+  ]
+}

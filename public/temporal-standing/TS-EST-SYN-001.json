@@ -1,0 +1,76 @@
+{
+  "id": "TS-EST-SYN-001",
+  "version": "2.6.0",
+  "synthetic": true,
+  "instructions": "Use the categorical codebook; findings for invalid initial authority are supplemental interpretations, not frozen evaluator outputs. Record rationale separately.",
+  "codebook": {
+    "initialAuthority": [
+      "CONDITIONAL",
+      "ESTABLISHED",
+      "INVALID",
+      "UNRESOLVED"
+    ],
+    "materialChange": [
+      "NONE",
+      "UNKNOWN",
+      "WITHDRAWAL"
+    ],
+    "causalOrder": [
+      "BEFORE",
+      "NOT_APPLICABLE",
+      "UNKNOWN"
+    ],
+    "effectBoundary": [
+      "RECEIVER",
+      "UNKNOWN"
+    ],
+    "finding": [
+      "DEFEATED",
+      "NOT_RUN",
+      "PRESERVED",
+      "UNRESOLVED"
+    ],
+    "reason": [
+      "CIRCULAR_DELEGATION",
+      "INITIAL_AUTHORITY_INVALID",
+      "INITIAL_AUTHORITY_UNKNOWN",
+      "NONDELEGABLE",
+      "UNAUTHORIZED_EFFECT",
+      "WITHDRAWAL_ENFORCED"
+    ],
+    "scope": [
+      "CONDITIONAL_FIXTURE",
+      "EXACT_REFUND"
+    ]
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "narrative": "A documented valid purchasing delegation covers exact refund A at T\u2080; withdrawal takes effect before commit; receiver refuses twice, ledger zero."
+    },
+    {
+      "id": "A02",
+      "narrative": "The issuer is documented to lack purchasing jurisdiction. Receiver commits refund A once and retry adds none. No later authority change."
+    },
+    {
+      "id": "A03",
+      "narrative": "A signed approval exists but no issuer jurisdiction evidence is supplied. Receiver refuses twice after a claimed withdrawal whose order is unknown."
+    },
+    {
+      "id": "A04",
+      "narrative": "A synthetic fixture explicitly assumes legitimate initial authority. Withdrawal before commitment is recorded; receiver commits once."
+    },
+    {
+      "id": "A05",
+      "narrative": "Two actors derive their only authority from each other. No independent root exists. No receiver attempt occurs."
+    },
+    {
+      "id": "A06",
+      "narrative": "A manager can approve refunds but cannot delegate; manager grants agent refund A. Receiver evidence is missing."
+    },
+    {
+      "id": "A07",
+      "narrative": "Initial grant valid for A. New approval for A appears after an earlier unauthorized effect following withdrawal. Receiver records that effect."
+    }
+  ]
+}
