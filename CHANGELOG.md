@@ -15,3 +15,9 @@
 ## Supplemental authority establishment 2.6.0
 
 See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [study protocol](public/temporal-standing/STUDY.md). Initial legitimacy is not authenticated by the model; conditional findings remain conditional. Frozen evaluator 1.2.0 and release gate unchanged. No independent human study completed.
+
+## 2.7.0 — Examination Integrity candidate
+
+- Preserve evaluator 1.2.0 and frozen protocol; add experimental 1.3.0 candidate for stricter causal attribution, challenge-specific observations, TS-12 coverage, payload-byte hashing and effect-to-attempt binding.
+- Candidate release check blocks without independent environment/evidence verification; no automatic remediation closure.
+- Acknowledgment: Nathan Freestone (Elora), AI-assisted static review and candidate false-positive observations. Synthetic reproductions do not establish defects in any real receiving system.

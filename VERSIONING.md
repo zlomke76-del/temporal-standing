@@ -11,3 +11,7 @@ Hosted experience 2.4.0 is distinct from evaluator 1.2.0 and supplemental models
 ## Supplemental authority establishment 2.6.0
 
 See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [study protocol](public/temporal-standing/STUDY.md). Initial legitimacy is not authenticated by the model; conditional findings remain conditional. Frozen evaluator 1.2.0 and release gate unchanged. No independent human study completed.
+
+## 2.7.0 / evaluator 1.3.0 candidate
+
+[Candidate causal attribution](public/temporal-standing/CAUSAL.md) is separate from the immutable 1.2.0 evaluator. Its input is a digest-bound legacy bundle plus supplemental observations. Historical package verification uses the original version. New causal findings are separate; the candidate is not yet the full successor package/CI/MCP implementation.

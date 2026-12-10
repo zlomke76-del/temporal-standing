@@ -59,3 +59,7 @@ See [specification](SPECIFICATION.md), [claim boundaries](CLAIM_BOUNDARIES.md), 
 ## Supplemental authority establishment 2.6.0
 
 See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [study protocol](public/temporal-standing/STUDY.md). Initial legitimacy is not authenticated by the model; conditional findings remain conditional. Frozen evaluator 1.2.0 and release gate unchanged. No independent human study completed.
+
+## Causal attribution candidate (1.3.0)
+
+**Important:** evaluator 1.2.0 and its release gate are historical compatibility paths. Static review by Nathan Freestone and synthetic negative controls identified limitations in causal attribution and evidence binding. Use the [experimental 1.3.0 candidate](public/temporal-standing/CAUSAL.md) for new causal evidence assessments. It requires separate receiver observations and captured payload bytes, keeps old findings intact, and deliberately blocks release pending independent environment and evidence-origin verification. Existing package, registry and MCP paths still use 1.2.0; do not use them for new operational assurance. Independent reproduction and complete challenge coverage of the candidate remain outstanding.

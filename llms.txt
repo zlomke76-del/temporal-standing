@@ -21,3 +21,5 @@
 [Materiality and evidence continuity](public/temporal-standing/MATERIALITY.md) distinguishes authority changes from examination dependency changes. Unknown impact is unresolved; conditional immateriality is not automatic evidence inheritance. Frozen evaluator 1.2.0 and release gate unchanged.
 
 - Authority establishment and study: https://studio.moralclarity.ai/temporal-standing-test/establishment (supplemental 2.6.0)
+
+- [Experimental causal attribution evaluator 1.3.0](public/temporal-standing/CAUSAL.md): separate candidate; no operational release acceptance.

@@ -13,3 +13,7 @@ The frozen paired protocol and evaluator 1.2.0 are unchanged. E0–E2 characteri
 ## Supplemental authority establishment 2.6.0
 
 See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [study protocol](public/temporal-standing/STUDY.md). Initial legitimacy is not authenticated by the model; conditional findings remain conditional. Frozen evaluator 1.2.0 and release gate unchanged. No independent human study completed.
+
+## Causal attribution candidate 1.3.0
+
+Expected outcome is not established cause. Candidate checks relate submitted normalized observations to receiver decisions, bytes and effects; they cannot prove capture, provenance, completeness or actual mechanism. The candidate release check blocks, including relabelled environments. Historical 1.2.0 gates are not operational assurance. A new favorable finding cannot automatically close a historical failure.

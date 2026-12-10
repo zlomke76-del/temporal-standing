@@ -1,6 +1,6 @@
 {
   "name": "temporal-standing-examination",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "private": true,
   "type": "module",
   "license": "Apache-2.0",
@@ -10,6 +10,7 @@
   "scripts": {
     "test": "node --experimental-strip-types --test tests/*.mjs tests/temporal-standing/*.mjs public/temporal-standing/self-test.mjs",
     "demo": "node examples/demo.mjs",
-    "mcp": "node public/temporal-standing/mcp.mjs"
+    "mcp": "node public/temporal-standing/mcp.mjs",
+    "causal": "node public/temporal-standing/v1.3.0/cli.mjs"
   }
 }
