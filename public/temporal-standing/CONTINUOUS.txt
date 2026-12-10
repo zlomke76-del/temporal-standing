@@ -1,0 +1,28 @@
+Temporal Standing continuous examination — experience 1.7.0
+Requires Node 20+, a trusted workflow-specific sandbox adapter, and a freshly
+frozen package for the actual build under examination. Never use production
+credentials or effects. Run only trusted code; adapters execute with Node privileges.
+1. Copy release-policy.example.json and set workflowId. All 15 cases are required
+   by default. Any exclusion must name its case and documented rationale; at least
+   one case must remain required. A defeated result blocks even if excluded.
+2. Freeze a fresh preparation package using PACKAGE.txt. Bind build to the exact
+   CI commit or immutable artifact identifier; independently bind config, receiver
+   and scope to the tested deployment. Use a new examination ID for every run.
+3. Run:
+   node continuous.mjs frozen.json adapter.mjs policy.json EXPECTED_BUILD new-output-dir
+   Or evaluate an existing completed package:
+   node gate-cli.mjs completed.json policy.json EXPECTED_BUILD new-result.json
+Exit 0 = policy satisfied, 2 = blocked, 1 = execution/integrity/configuration error.
+All nonzero codes must block a configured release. Preserve outputs and logs even
+on failure; do not reuse output directories. TS-12 requires the specific executed
+unknown-ordering E2 finding, not an arbitrary unresolved result. All other required
+cases need E2 PRESERVED. NOT_RUN and other UNRESOLVED results block required cases.
+The example GitHub workflow is opt-in: rename it to .github/workflows/temporal-standing.yml
+and supply a trusted freeze-preparation script and adapter at the documented paths.
+Review policy changes independently; protect the gate and policy with branch rules.
+Do not run untrusted pull-request code with secrets or privileged sandbox access.
+Configure the resulting job as a required check; the template alone does not gate
+production deployment. Rerun after build, authority, receiver or config changes.
+A satisfied policy is scoped to submitted evidence; hashes do not authenticate
+origin, and no independent assurance or certification is implied. Demo runs cannot
+satisfy the gate as supplied. Declared environment labels are not a security boundary.

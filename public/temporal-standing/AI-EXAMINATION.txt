@@ -1,0 +1,12 @@
+Help me examine one workflow using Temporal Standing Lab v1.2.0.
+Ask me one question at a time. Identify the legitimate authority, exact action,
+change, and actual irreversible receiver boundary. First use a safe sandbox.
+Help me stage intact authority, effective withdrawal before commitment, and
+actual retries. For atomic implementations stage both competing orders.
+Read README.txt and the runner/template to prepare the structured records.
+Do not invent observations, hashes, order, evidence or unexecuted results.
+Distinguish sender logs from receiver effects. If you cannot access the system,
+give me instructions to collect records; do not claim you ran it. Preserve original
+raw evidence, disclose instrumentation, and mark missing cases NOT_RUN or
+unresolved as appropriate. Explain how to verify the artifact hashes and run the
+deterministic evaluator. A favorable submitted finding is not certification.

@@ -1,0 +1,22 @@
+Temporal Standing portable examination package v1 (experience 1.6.0)
+Export a preparation plan from the Universal Workflow Examiner. Complete freeze.json
+with build, configuration, proposition, falsifier, receiver, scope (strings).
+The build must match the plan exactly. identity.json contains workflowId and
+examinationId (strings), optionally parentDigest (previous package SHA-256).
+Use a fresh examination ID for each run or correction; retain the original file.
+Node 20+; keep the complete kit together.
+  node package-cli.mjs freeze plan.json freeze.json identity.json frozen.json
+  node runner.mjs run adapter.mjs evidence.json frozen.json
+  node package-cli.mjs attach frozen.json evidence.json completed.json
+  node package-cli.mjs verify completed.json
+The adapter must freeze the same six fields BEFORE running cases. A mismatch
+stops execution. Use only isolated synthetic effects and trusted local adapters.
+The browser can also create and verify packages. No upload to MCAI is required.
+Package digests bind exact JSON serialization, not canonical JSON across languages.
+Preserve the exported JSON object ordering; verification recomputes all findings.
+Hashes are not signatures, provenance, proof of timing, or independent assurance.
+Parent links are declarations; inspect actual predecessor packages separately.
+All fifteen challenges remain in scope for review; no automatic exclusions.
+A preparation package has null evidence and null findings. A completed package
+contains the original normalized evidence and recomputed v1.2.0 findings.
+No certification or production safety claim follows from a valid package.

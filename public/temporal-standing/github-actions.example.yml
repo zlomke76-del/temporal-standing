@@ -1,0 +1,30 @@
+name: Temporal Standing examination
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  examine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Supply these trusted, workflow-specific files. No production credentials.
+      - name: Freeze current build
+        run: node examination/prepare.mjs "$GITHUB_SHA" frozen.json
+      - name: Run and gate
+        run: node public/temporal-standing/continuous.mjs frozen.json examination/adapter.mjs examination/policy.json "$GITHUB_SHA" examination-output
+      - name: Preserve examination record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: temporal-standing-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            frozen.json
+            examination-output/
+          if-no-files-found: warn
