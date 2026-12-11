@@ -33,6 +33,10 @@ Start with [runner instructions](public/temporal-standing/README.txt), [portable
 
 PRESERVED, DEFEATED, UNRESOLVED and NOT RUN describe the submitted examination only. E2 means supplied artifacts satisfy digest and selected structural checks; it does not authenticate their source. E3/E4 require outside examination. TS-12 intentionally expects unresolved causal ordering when that is what evidence supports. A valid release gate is not permission to deploy. No historical finding automatically applies to a materially changed workflow.
 
+## Verify a refund at the receiver
+
+The [paired sandbox refund examination](examples/receiver-examination/README.md) runs three operations against one SQLite receiver. Query the receiver directly to verify one posting with approval intact, zero after withdrawal, and a posting that contradicts a deliberately false adapter refusal. The example includes the raw ledger, adapter report, and read-only checker.
+
 ## Repository map
 
 - `public/temporal-standing/` — portable evaluator v1.2.0, runner, package tools, release gate, MCP, registry and archived evaluators. Paths retained for compatibility with the hosted Lab.
