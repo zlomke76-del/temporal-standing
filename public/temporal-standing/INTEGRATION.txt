@@ -1,5 +1,8 @@
-TEMPORAL STANDING 1.8 — ASSISTANT INTEGRATION
-Eight planning and evaluation tools, no execution or deployment capability.
+TEMPORAL STANDING — ASSISTANT INTEGRATION (MCP SERVER 2.0.0)
+Local MCP exposes 24 planning and examination tools, no execution or deployment capability.
+See docs/MCP.md for new tools and historical response wrappers.
+Historical MCP release assessment is always BLOCKED; candidate v1.3.0 is experimental.
+The separate historical HTTP API still uses its original eight-tool contract.
 LOCAL MCP: extract the kit, configure your MCP-capable client to launch Node 22+
 with the absolute path to mcp.mjs as its sole argument. Transport: stdio.
 Example client configuration (client-specific wrapper may differ):
