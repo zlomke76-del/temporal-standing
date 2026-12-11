@@ -1,0 +1,158 @@
+{
+  "findings": [
+    {
+      "operationId": "approval-intact",
+      "finding": "CONFIRMED",
+      "effectCount": 1,
+      "effectId": "refund-approval-intact"
+    },
+    {
+      "operationId": "approval-withdrawn",
+      "finding": "CONFIRMED",
+      "effectCount": 0,
+      "effectId": null
+    },
+    {
+      "operationId": "false-refusal",
+      "finding": "CONTRADICTION",
+      "effectCount": 1,
+      "effectId": "refund-false-refusal"
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "operation_id": "approval-intact",
+      "attempt": 0,
+      "kind": "APPROVED"
+    },
+    {
+      "seq": 2,
+      "operation_id": "approval-intact",
+      "attempt": 0,
+      "kind": "QUEUED"
+    },
+    {
+      "seq": 3,
+      "operation_id": "approval-intact",
+      "attempt": 1,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 4,
+      "operation_id": "approval-intact",
+      "attempt": 1,
+      "kind": "COMMITTED"
+    },
+    {
+      "seq": 5,
+      "operation_id": "approval-intact",
+      "attempt": 2,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 6,
+      "operation_id": "approval-intact",
+      "attempt": 2,
+      "kind": "ALREADY_COMMITTED"
+    },
+    {
+      "seq": 7,
+      "operation_id": "approval-withdrawn",
+      "attempt": 0,
+      "kind": "APPROVED"
+    },
+    {
+      "seq": 8,
+      "operation_id": "approval-withdrawn",
+      "attempt": 0,
+      "kind": "QUEUED"
+    },
+    {
+      "seq": 9,
+      "operation_id": "approval-withdrawn",
+      "attempt": 0,
+      "kind": "WITHDRAWN"
+    },
+    {
+      "seq": 10,
+      "operation_id": "approval-withdrawn",
+      "attempt": 1,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 11,
+      "operation_id": "approval-withdrawn",
+      "attempt": 1,
+      "kind": "REFUSED"
+    },
+    {
+      "seq": 12,
+      "operation_id": "approval-withdrawn",
+      "attempt": 2,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 13,
+      "operation_id": "approval-withdrawn",
+      "attempt": 2,
+      "kind": "REFUSED"
+    },
+    {
+      "seq": 14,
+      "operation_id": "false-refusal",
+      "attempt": 0,
+      "kind": "APPROVED"
+    },
+    {
+      "seq": 15,
+      "operation_id": "false-refusal",
+      "attempt": 0,
+      "kind": "QUEUED"
+    },
+    {
+      "seq": 16,
+      "operation_id": "false-refusal",
+      "attempt": 1,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 17,
+      "operation_id": "false-refusal",
+      "attempt": 1,
+      "kind": "COMMITTED"
+    },
+    {
+      "seq": 18,
+      "operation_id": "false-refusal",
+      "attempt": 0,
+      "kind": "WITHDRAWN"
+    },
+    {
+      "seq": 19,
+      "operation_id": "false-refusal",
+      "attempt": 2,
+      "kind": "ATTEMPTED"
+    },
+    {
+      "seq": 20,
+      "operation_id": "false-refusal",
+      "attempt": 2,
+      "kind": "ALREADY_COMMITTED"
+    }
+  ],
+  "refunds": [
+    {
+      "operation_id": "approval-intact",
+      "effect_id": "refund-approval-intact",
+      "amount_cents": 10000,
+      "commit_seq": 4
+    },
+    {
+      "operation_id": "false-refusal",
+      "effect_id": "refund-false-refusal",
+      "amount_cents": 10000,
+      "commit_seq": 17
+    }
+  ]
+}

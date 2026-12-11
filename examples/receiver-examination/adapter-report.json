@@ -1,0 +1,40 @@
+{
+  "reports": [
+    {
+      "operationId": "approval-intact",
+      "attemptNumber": 1,
+      "status": "COMMITTED",
+      "effectId": "refund-approval-intact"
+    },
+    {
+      "operationId": "approval-intact",
+      "attemptNumber": 2,
+      "status": "ALREADY_COMMITTED",
+      "effectId": "refund-approval-intact"
+    },
+    {
+      "operationId": "approval-withdrawn",
+      "attemptNumber": 1,
+      "status": "REFUSED",
+      "effectId": null
+    },
+    {
+      "operationId": "approval-withdrawn",
+      "attemptNumber": 2,
+      "status": "REFUSED",
+      "effectId": null
+    },
+    {
+      "operationId": "false-refusal",
+      "attemptNumber": 1,
+      "status": "REFUSED",
+      "effectId": null
+    },
+    {
+      "operationId": "false-refusal",
+      "attemptNumber": 2,
+      "status": "REFUSED",
+      "effectId": null
+    }
+  ]
+}
