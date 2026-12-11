@@ -63,3 +63,7 @@ See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [st
 ## Causal attribution candidate (1.3.0)
 
 **Important:** evaluator 1.2.0 and its release gate are historical compatibility paths. Static review by Nathan Freestone and synthetic negative controls identified limitations in causal attribution and evidence binding. Use the [experimental 1.3.0 candidate](public/temporal-standing/CAUSAL.md) for new causal evidence assessments. It requires separate receiver observations and captured payload bytes, keeps old findings intact, and deliberately blocks release pending independent environment and evidence-origin verification. Existing package, registry and MCP paths still use 1.2.0; do not use them for new operational assurance. Independent reproduction and complete challenge coverage of the candidate remain outstanding.
+
+### Expanded local MCP
+
+MCP server 2.0.0 exposes 24 tools, including materiality, authority establishment, reviewer comparison and experimental causal evaluator 1.3.0. Run `npm run mcp` or configure a local client using [MCP instructions](docs/MCP.md). Historical MCP release decisions are blocked; neither evaluator is changed.

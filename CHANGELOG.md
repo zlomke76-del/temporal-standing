@@ -21,3 +21,7 @@ See [authority establishment](public/temporal-standing/ESTABLISHMENT.md) and [st
 - Preserve evaluator 1.2.0 and frozen protocol; add experimental 1.3.0 candidate for stricter causal attribution, challenge-specific observations, TS-12 coverage, payload-byte hashing and effect-to-attempt binding.
 - Candidate release check blocks without independent environment/evidence verification; no automatic remediation closure.
 - Acknowledgment: Nathan Freestone (Elora), AI-assisted static review and candidate false-positive observations. Synthetic reproductions do not establish defects in any real receiving system.
+
+## MCP server 2.0.0 — supplemental interoperability update
+- Expand local stdio MCP from eight to 24 tools; add authority, materiality, calibration, causal candidate and registry analysis.
+- Preserve evaluator versions; mark historical MCP responses and block MCP release decisions. Existing MCP consumers must adapt response wrappers. No remote transport or execution capability added.
