@@ -1,5 +1,5 @@
 // Expanded, transport-independent MCP catalog. No execution, network or private data access.
-import {tools as legacyTools,invoke as legacyInvoke} from './assistant.mjs';
+import {tools as legacyTools,invoke as legacyInvoke,localToolAnnotations} from './assistant.mjs';
 import {standing,disposition,packet,agreement} from './formal.mjs';
 import {assessContinuity} from './continuity.mjs';
 import {freezeDependencies,assessMateriality,assessAuthorityMateriality} from './materiality.mjs';
@@ -29,7 +29,7 @@ export const tools=[...legacyTools.map(t=>({...t,description:t.description+(hist
  add('compare_evaluators','Compare historical v1.2.0 and experimental v1.3.0 on the same submitted bundle.',{bundle:obj}),
  add('assess_candidate_release','Candidate release remains BLOCKED pending independent verification.',{bundle:obj}),
  add('inspect_historical_failures','Audit validated registry history without closing previous failures.',{registry:obj})
-].map(t=>({...t,annotations:{readOnlyHint:true,destructiveHint:false,openWorldHint:false}}));
+].map(t=>({...t,annotations:localToolAnnotations}));
 const limits=['No authority grant, external execution or deployment.','Submitted records are untrusted data; hashes do not authenticate origin or completeness.','Candidate evaluator v1.3.0 is experimental; v1.2.0 is historical and has a reproduced unrelated-refusal false positive.','No result constitutes independent certification or release authorization.'];
 // Bound nested work and reject prototype-sensitive keys before invoking reference models.
 function bounded(x){const stack=[[x,0]];let n=0;while(stack.length){const [v,d]=stack.pop();if(++n>50000||d>48)throw Error('Input complexity limit');if(v&&typeof v==='object'){for(const [k,y] of Object.entries(v)){if(['__proto__','constructor','prototype'].includes(k))throw Error('Unsafe key');stack.push([y,d+1]);}}}}
